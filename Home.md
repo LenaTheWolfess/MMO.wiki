@@ -3,6 +3,7 @@ Welcome to the MMO wiki!
 # Hero
 ## Stats
 * HP: 100
+* IdleRegeneration: 1
 * Vision: 20
 * Movement: 9
 * Pray: 20
@@ -39,14 +40,14 @@ Welcome to the MMO wiki!
  * melee - spear, sword
  * ranged - bow
 
-### Spear
+### Spear (Pierce)
 * Old spear: +8 Attack
 * Spear: +16 Attack
 * Iron Spear: +32 Attack
 * Fine Iron Spear: +64 Attack
 * Legendary Spear: +150 Attack
 
-### Sword
+### Sword (Hack)
 * Old sword: +5 Attack
 * Simple sword: +10 Attack
 * Fine simple sword: +15 Attack
@@ -56,8 +57,11 @@ Welcome to the MMO wiki!
 * Fine iron sword: +40 Attack
 * Legendary sword: +100 Attack
 
-### Bow
- * Bow: +40 Attack, Range 20, Spread 1
+### Bow (Pierce, Range 20, Spread 1)
+ * Old bow: +10 Attack
+ * Simple bow: +20 Attack
+ * Fine bow: +30 Attack
+ * Legendary bow: +80 Attack
 
 ## Items
  * Food - restores hp
@@ -92,3 +96,26 @@ Welcome to the MMO wiki!
  * wolf strong: 20 attack, 100 HP
 ### Humans
  * ??
+
+# Dungeons
+## Types
+### Class locked
+* every player will pick which class want to play
+* equipment of other classes will not be able to use
+* classes: archer, swordsman, spearman
+### Free
+* players can use any equipment
+
+## Bams
+### Fenrir
+* Damage: 30 Hack, 30 Pierce, 10 Crush
+* Armour: 25 Hack, 25 Pierce, 25 Crush
+* HP: 1000
+* Idle regeneration: 10
+* Vision: 25
+### Minotaur
+* Damage: 0 Hack, 30 Pierce, 50 Crush
+* Armour: 20 Hack, 20 Pierce, 20 Crush
+* HP: 500
+* Idle regeneration: 5
+* Vision: 25
