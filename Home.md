@@ -100,7 +100,7 @@ Welcome to the MMO wiki!
 # Dungeons
 ## Types
 ### Class locked
-* every player will pick which class want to play
+* every player will pick which class want to play (Not implemented)
 * equipment of other classes will not be able to use
 * classes: archer, swordsman, spearman
 ### Free
